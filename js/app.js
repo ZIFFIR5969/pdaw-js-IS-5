@@ -22,7 +22,6 @@ acord.addEventListener("change", function() {
 function verification (input,error,valid,message) {
     if (valid) {
         input.classList.remove("invalid");
-        error.textContent = "";
         error.style.display = "none";
     } else {
         input.classList.add("invalid");
@@ -33,6 +32,14 @@ function verification (input,error,valid,message) {
     return valid;
 }
 
+function suntCifre(text) {
+    for (let i = 0; i < text.length; i++) {
+        if (!"0123456789".includes(text[i])) {
+            return false;
+        }
+    }
+    return true;
+}
 
 
 submitbtn.addEventListener("click", function () {
@@ -54,8 +61,13 @@ submitbtn.addEventListener("click", function () {
 
     const phoneOk = verification(
         phoneInput, phoneError,
-        phone.length === 9 && suntCifre(phone),
+        phone.length == 9 && suntCifre(phone),
         "Telefonul are 9 cifre, de ex. 060123456"
     );
 
+        if (nameOk && adressOk && phoneOk) {
+        contactform.style.display = "none";
+        document.getElementById("finalMessage").textContent = name + ", pizza ajunge în 40 de minute.";
+        result.style.display = "block";
+    }
 });

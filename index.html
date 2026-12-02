@@ -1,50 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
     <title>Document</title>
 </head>
+
 <body>
 
     <div id="contactform">
-        
+
         <h2>🍕 Forno Vecchio</h2>
         <p class="subtitle">Comandă pizza cu livrare</p>
-        
 
-     
+
         <label for="nameInput" class="textform">Nume</label>
         <input type="text" id="nameInput" class="inputs" placeholder="">
         <p class="error" id="nameError"></p>
 
-        
+
         <label for="adressInput" class="textform">Adresa</label>
         <input type="text" id="adressInput" class="inputs" placeholder="">
         <p class="error" id="adressError"></p>
 
 
-        
         <label for="phoneInput" class="textform">Telefon</label>
         <input type="text" id="phoneInput" class="inputs" placeholder="">
         <p class="error" id="phoneError"></p>
 
-        <label >
-        <input type="checkbox" id="acord">
-        Sunt de acord cu regurile
+
+        <label>
+            <input type="checkbox" id="acord">
+            Sunt de acord cu regurile
         </label>
 
-        <button type="button" id="submitbtn" disabled>Comandă</button>
 
+        <button type="button" id="submitbtn" disabled>Comandă</button>
 
     </div>
 
     <div id="result">
-    <h2 class="pe-drum">🛵Comanda e pe <br>drum!</h2>
-    <p id="finalMessage"></p>
+        <h2 class="pe-drum">🛵Comanda e pe <br>drum!</h2>
+        <p id="finalMessage"></p>
     </div>
 
-<script src="js/app.js"></script>
+    <script src="js/app.js"></script>
 </body>
+
 </html>
