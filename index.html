@@ -11,39 +11,36 @@
     <div id="contactform">
         
         <h2>🍕 Forno Vecchio</h2>
-        <p >Comanda pizza cu livrare</p>
+        <p class="subtitle">Comandă pizza cu livrare</p>
         
 
      
-        <label for="name">Nume</label>
-        <input type="text" id="nameInput" placeholder="">
-     
+        <label for="name" class="textform">Nume</label>
+        <input type="text" id="nameInput" class="inputs" placeholder="">
+        <p class="error" id="nameError"></p>
 
         
-        <label for="adresa">Adresa</label>
-        <input type="text" id="adresaInput" placeholder="">
-       
+        <label for="adress" class="textform">Adresa</label>
+        <input type="text" id="adresaInput" class="inputs" placeholder="">
+        <p class="error" id="adressError"></p>
+
 
         
-        <label for="telefon">Telefon</label>
-        <input type="text" id="telefonInput" placeholder="">
-      
+        <label for="hone" class="textform">Telefon</label>
+        <input type="text" id="telefonInput" class="inputs" placeholder="">
+        <p class="error" id="phoneError"></p>
 
-        <label for="bifa">
+        <label >
         <input type="checkbox" id="acord">
         Sunt de acord cu regurile
         </label>
 
-        <button type="button" id="submitbtn" disabled>Comanda</button>
+        <button type="button" id="submitbtn" disabled>Comandă</button>
 
 
     </div>
 
-
-
-
-
-
+    <div id="result"></div>
 
 <script src="js/app.js"></script>
 </body>
