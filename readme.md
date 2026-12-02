@@ -1,3 +1,3 @@
-Carasovschi Vlad
-IS11Z
-IS-5
+Nume:Carasovschi Vlad
+Grupa:IS11Z
+Varianta:IS-5
