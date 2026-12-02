@@ -5,6 +5,7 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
+    margin: 0;
 }
 
 #contactform {
@@ -58,8 +59,21 @@ body {
         font-weight: bold;
     }
 
-    .result {
+    .error {
+        color: #e63946;
+       display: none;
+    }
+
+    #result {
         text-align: center;
         display:none;
-        
+        background-color: white;
+        border-radius: 10px;
+        padding: 20px;
+        font-size: 23px;
     }
+
+    .pe-drum {
+    color: #3b1f1a;
+    
+}

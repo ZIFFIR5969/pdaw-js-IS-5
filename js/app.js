@@ -1,9 +1,9 @@
 const contactform = document.getElementById("contactform");
-const result = document.getElementById("result");
 
-const name = document.getElementById("name");
-const adress = document.getElementById("adresa");
-const phone = document.getElementById("telefon");
+
+const name = document.getElementById("nameInput");
+const adress = document.getElementById("adressInput");
+const phone = document.getElementById("phoneInput");
 
 const nameError = document.getElementById("nameError");
 const adressError = document.getElementById("adressError");
@@ -12,10 +12,39 @@ const phoneError = document.getElementById("phoneError");
 const acord = document.getElementById("acord");
 const submitbtn = document.getElementById("submitbtn");
 
+const result = document.getElementById("result");
 
 acord.addEventListener("change", function() {
     submitbtn.disabled = !acord.checked;
 });
 
 
-function verification 
+function verification (input,error,valid,message) {
+    if (valid) {
+        input.classList.remove("invalid");
+        error.textContent = "";
+        error.style.display = "none";
+    } else {
+        input.classList.add("invalid");
+        error.textContent = message;
+        error.style.display = "block";
+    }
+
+    return valid;
+}
+
+
+
+submitbtn.addEventListener("click", function () {
+    const name = nameInput.value.trim();
+    const adress = adressInput.value.trim();
+    const phone = phoneInput.value.trim();
+
+    const nameOk = verification(
+        nameInput, nameError,
+        name.length >= 3,
+        "Numele trebuie să aibă cel puțin 3 litere"
+    );
+
+   
+});
