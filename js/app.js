@@ -46,5 +46,16 @@ submitbtn.addEventListener("click", function () {
         "Numele trebuie să aibă cel puțin 3 litere"
     );
 
-   
+    const adressOk = verification(
+        adressInput, adressError,
+        adress.length >= 10,
+        "Adresa trebuie să aibă cel puțin 10 caractere"
+    );
+
+    const phoneOk = verification(
+        phoneInput, phoneError,
+        phone.length === 9 && suntCifre(phone),
+        "Telefonul are 9 cifre, de ex. 060123456"
+    );
+
 });
